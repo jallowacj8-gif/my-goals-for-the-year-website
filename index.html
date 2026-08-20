@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This page contains all the things all the things
+    I would be learning as I learn HTML.">
+    <title>My First Web Page</title>
+    <link rel="icon" href="html5.png" type="image/x-icon">
+    <link rel="stylesheet" href="main.css" type="text/css">
+    <style>
+        html{
+            font-size: 16px;
+        }
+
+        body{
+            background-color: #333;
+            color: whitesmoke;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Goals for the Year</h1>
+
+        <hr>
+        <nav aria-label="primary-navigation">
+            <ul>
+                <li>
+                    <a href="#html">learning html</a>
+                </li>
+                <li>
+                    <a href="#vacation">planning a vacation</a>
+                </li>
+                <li>
+                <a href="#contact">Contact Me</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+  <main>
+        <article id="html">
+            <h2>I´m Ready to Learn HTML</h2>
+            <p>This is my First Web Page.</p>
+
+            <section>
+                <h3>HTML5</h3>
+                <img src="img/html5-logo.png"  height="250" width="200" title="learning html">
+                <figure>
+                    <figcaption>
+                        An Example of HTML5 Code
+                    </figcaption>
+                    <p>
+                        <code>&lt;h&gt;Hello World!&lt;/h&gt;</code>
+                    </p>
+                </figure>
+            </section>
+            <section>
+                <h3>My Daily Schedule</h3>
+                <p>Let me tell you how:<br>&nbsp;&nbsp;&nbsp;</p>
+                <ol>
+                    <li> ...I learn more about wed dev.<br>&nbsp;&nbsp;&nbsp;</li>
+                    <li>...I plan out my shedule.<br>&nbsp;&nbsp;&nbsp;</li>
+                    <li>...I use resourses from <abbr title="Mozzilla Developer Network">
+                        <a href="https://developer.mozilla.org/">MDN</a>
+                        </abbr><br>&nbsp;&nbsp;&nbsp;
+                    </li>
+                </ol>
+                <aside>
+                    <details>
+                        <summary>Guess the <mark>number of 
+                            hours</mark> i code per day</summary>
+                            <p>I start at <time datetime="08:00">8am</time> i write code for <time datetime="PT3H">3  hours</time> evert morning</p>
+                    </details>
+                </aside>
+                <br>
+                <table>
+                    <caption>My Daily Schedule</caption>
+                    <thead>
+                        <tr>
+                            <th>&nbsp;</th>
+                            <th scope="col">Time</th>
+                            <th scope="col">Activity</th>    
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Morning</th>
+                            <td>
+                                <time datetime="08:00">8am</time>
+                                -<time datetime="11:00">11am</time>
+                            </td>
+                            <td>Write Code</td>
+                        </tr>
+                    
+                        <tr>
+                            <th scope="row">Break</th>
+                            <td>
+                                <time datetime="11:00">11am</time>
+                                -<time datetime="12:00">12am</time>
+                            </td>
+                            <td>Eat Lunch</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Afternoon</th>
+                            <td>
+                                <time datetime="12:00">12pm</time>
+                                -<time datetime="17:00">5pm</time>
+                            </td>
+                            <td>Study For Other Courses</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Evening</th>
+                            <td rowspan="2">All Other Times</td>
+                            <td>Free Time</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Night</th>
+                            <td>Sleep</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">and That's What I Do Everyday,
+                                 5 Days a Week. Just eat Sleep code ..and recharge!</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+        </article>
+
+        <hr>
+
+        <article id="vacation">
+            <h2>I am Also Planning Vacation</h2>
+            <p>I´ve been working hard and need a getaway.</p>
+            <p>I live in <abbr title="Kansas">KS</abbr> so i want to visit a beach.</p>
+
+            <section>
+                <h3>Places I´d Like to Visit</h3>
+                <ul>
+                    <li>
+                        <p>I´ve heard good things about the caribbean.</p>
+                            <figure>
+                                <img src="img/island.jpg" alt="caribbean beach" title="I want to visit a caribbean beach"
+                                height="300" width="500" loading="lazy">
+                                <figcaption>
+                                    caribbean beach getaway
+                                </figcaption>
+                            </figure>
+                    
+                    </li>
+                    <li>
+                        <p>I´ve heard good things about going here:</p>
+                        <address>
+                        Margaritaville Island Reserve Riviera Cancun<br>
+                        Bhia Petempich Puerto Morelos, Mexico<br>
+                        Colonia Morelos, Mexico 77580
+                        </address>
+                        <figure>
+                            <img src="img/vacay.jpeg" alt="cancun vacation" title="It´s 5 o`clock somewhere!"
+                            height="300" width="500" loading="lazy">
+                            <figcaption>
+                                A Caribbean Vacation Image
+                            </figcaption>
+                        </figure>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- TODO: Add more places -->
+
+            <section>
+                <h3>Places i want to avoid</h3>
+                <dl>
+                    <dt>North Pole</dt>
+                    <dd>I hear this is <strong>cold</strong>!</dd>
+
+                    <dt>South Pole</dt>
+                    <dd>This is also cold.</dd>
+                </dl>
+            </section>
+
+        </article>
+
+        <hr>
+
+        <article id="contact">
+            <h2>Contact Me</h2>
+            <p>I'll really like to hear from you</p>
+
+            <form action="https://httpbin.org/get" method ="get">
+                <fieldset>
+                    <legend>Personal Info</legend>
+                <p>
+                    <label for="firstName">First Name:</label>
+                    <input type="text" name="firstname" id="firstName"
+                    placeholder="Amy" autocomplete="on"
+                    required autofocus><br>
+                </p>
+                <p>
+                    <label for="lastName">Last Name:</label>
+                    <input type="text" name="lastname" id="lastName"
+                    placeholder="Jallow" autocomplete="on"
+                    required><br>
+                </p>
+                <p>
+                    <label for="password">Password:</label>
+                    <input type="text" name="password" id="password"
+                    placeholder="your secret" autocomplete="on"
+                    required><br>
+                </p>
+                <p>
+                    <label for="phone">Phone:</label>
+                    <input type="tel" name="phone" id="phone"
+                    placeholder="888-888-8888"
+                     pattern="[0-9]{3}[0-9]{3}[0-9]{4}" required><br>
+                </p>
+                <p>
+                    <label for="decade">Favourite decade:</label>
+                    <input type="number" name="decade" id="decade"
+                    placeholder="year" min="1950" max="2020"
+                    step="10" value="2000" required><br>
+                </p>
+                <p>
+                    <label for="coffee"> Favourite Coffee</label>
+                    <select name="coffee" id="coffee" multiple size="5">
+                        <optgroup label="Coffees">
+                            <option value="regular coffee">Regular Coffee</option>
+                            <option value="iced coffee">Iced Coffee</option>
+                        </optgroup>
+                        <optgroup label="Espresso Drinks">
+                            <option value="latte" selected>Latte</option>
+                            <option value="cappuccino">Cappuccino</option>
+                            <option value="cortado">Cortado</option>
+                            <option value="americano">Americano</option>
+                        </optgroup>
+                        <option value="others">Others</option>
+                    </select>
+                    <br>
+                </p>
+                <!-- <p>
+                <label for="coffee">Favourite Coffee</label>
+                <input type="text" name="coffee" id="coffee" list="coffee-list">
+                <datalist id="coffee-list">
+                    <option value="coffee"></option>
+                    <option value="latte"></option>
+                    <option value="espresso"></option>
+                    <option value="cortado"></option>
+                    <option value="americano"></option>
+                    <option value="others"></option>
+
+                </datalist>
+                </p> -->
+                </fieldset>
+                <br>
+                <fieldset>
+                    <legend>What is your favourite food?</legend>
+                    <p>
+                        <input type="radio" name="food" id="tacos" value="tacos">
+                        <label for="tacos">Tacos</label>
+                    </p>
+                    <p>
+                        <input type="radio" name="food" id="pizza" value="pizza">
+                        <label for="pizza">Pizza</label>
+                    </p>
+                    <p>
+                        <input type="radio" name="food" id="other" value="other">
+                        <label for="other">Other</label>
+                    </p>
+                </fieldset>
+                <br>
+                <fieldset>
+                    <legend>Do you have pets?</legend>
+                    <p>
+                        <input type="checkbox" name="pets" id="dog" value="dog">
+                        <label for="dog">Dog</label>
+                    </p>
+                    <p>
+                        <input type="checkbox" name="pets" id="cat" value="cat">
+                        <label for="cat">Cat</label>
+                    </p>
+                    <p>
+                        <input type="checkbox" name="pets" id="fish" value="fish">
+                        <label for="fish">Fish</label>
+                    </p> 
+                    <p>
+                        <input type="checkbox" name="pets" id="otherpet" value="otherpet">
+                        <label for="otherpet">Other</label>
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>Send me a note</legend>
+                    <label for="message">Message</label>
+                    <br>
+                    <textarea name="message" id="message" cols="30" rows="10"
+                     placeholder="type in your message"></textarea>
+                </fieldset>
+                <br>
+                <button type="submit">Submit</button>
+                <button type="submit" formaction="https://httpsbin.org/post" formmethod="post">Post</button>
+                <button type="reset">Reset</button>
+            </form>
+            
+        </article>
+    </main>
+    <hr>
+    <footer>
+        <p>
+            Anywhere cold.<strong>No way!</strong>
+        </p>
+        &lt;&lt;&lt; &copy; <a href="about.html">Amy Colleh</a> &gt;&gt;&gt;
+        <p>
+            <a href="#">Back to Top</a>
+        </p>
+    </footer>
+
+</body>
+</html>
